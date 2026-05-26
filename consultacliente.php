@@ -35,5 +35,7 @@
         ";
     }
 ?>
-<a href="">Excluir</a>
-<a href="">Alterar</a>
+<a href="deletarcliente.php?id=<?phpecho campos['codigo']?>"> 
+    Excluir
+    </a>
+<a href="areadealterar.php?id=<?php echo $campos['codigo']?>">Alterar</a>
