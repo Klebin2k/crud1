@@ -1,0 +1,129 @@
+/* Reset e configurações base */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Cartões (Cards) */
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: white;
+}
+
+.bg-primary { background-color: #3498db; }
+.bg-success { background-color: #2ecc71; }
+.bg-secondary { background-color: #7f8c8d; }
+.bg-info { background-color: #17a2b8; }
+
+.card-body {
+    padding: 20px;
+}
+
+/* Formulários */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.info-box {
+    background: #e9ecef;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+    margin-bottom: 15px;
+}
+
+/* Botões e Ações */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.btn-primary { background: #3498db; width: 100%; }
+.btn-primary:hover { background: #2980b9; }
+
+.btn-success { background: #2ecc71; width: 100%; }
+.btn-success:hover { background: #27ae60; }
+
+.btn-search { background: #7f8c8d; }
+.btn-search:hover { background: #6c7a7d; }
+
+.btn-warning { background: #f39c12; }
+.btn-warning:hover { background: #d68910; }
+
+.btn-danger { background: #e74c3c; }
+.btn-danger:hover { background: #c0392b; }
+
+.btn-secondary { background: #bdc3c7; color: #333; }
+.btn-secondary:hover { background: #95a5a6; color: white;}
+
+/* Utilitários de Layout */
+.d-flex {
+    display: flex;
+    gap: 10px;
+}
+
+.d-flex input {
+    flex: 1;
+}
+
+.actions-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}

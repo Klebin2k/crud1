@@ -1,27 +1,45 @@
 <!DOCTYPE html>
-<html lang="PT-BR">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de professor</title>
+    <title>Gestão de Professores - Kleber</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="container">
+    <h2>Gestão de Professores</h2>
 
-<form action="consultaprofessor.php" method="POST">
-        Digite um nome completo: <br/>
-        <input type="text" name="cxpesquisa"/>
-        <input type="submit" value="Pesquisar">
-    </form>
+    <div class="card">
+        <div class="card-header bg-secondary">Pesquisar Professor</div>
+        <div class="card-body">
+            <form action="consultaprofessor.php" method="POST" class="d-flex">
+                <input type="text" name="cxpesquisa" placeholder="Digite o nome completo" required>
+                <button type="submit" class="btn btn-search">Pesquisar</button>
+            </form>
+        </div>
+    </div>
 
-
-    <form action="inserirprofessor.php" method="POST">
-        Professor:<br/>
-        <input type="text" name="cxprof"/><br/>
-        Matéria:<br/>
-        <input type="text" name="cxmateria"/><br/>
-        Curso:<br/>
-        <input type="text" name="cxcurso"/><br/>
-        <input type="submit" value="Gravar"/>
-    </form>    
+    <div class="card">
+        <div class="card-header bg-success">Adicionar Novo Professor</div>
+        <div class="card-body">
+            <form action="inserirprofessor.php" method="POST">
+                <div class="form-group">
+                    <label>Professor:</label>
+                    <input type="text" name="cxprof" required>
+                </div>
+                <div class="form-group">
+                    <label>Matéria:</label>
+                    <input type="text" name="cxmateria" required>
+                </div>
+                <div class="form-group">
+                    <label>Curso:</label>
+                    <input type="text" name="cxcurso" required>
+                </div>
+                <button type="submit" class="btn btn-success">Gravar Professor</button>
+            </form>
+        </div>
+    </div>
+</div>
 </body>
 </html>
